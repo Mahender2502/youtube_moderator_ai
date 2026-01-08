@@ -96,3 +96,9 @@ client_secret1.json
 ##################################
 *.tgz
 *.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
